@@ -1,1 +1,2 @@
-# This is my home studio script Wiki
+# This is my Mididings configuration Wiki
+* [How to build Mididings on Raspbian or Ubuntu](https://github.com/stefets/live-config/wiki/How-I-build-Mididings)
