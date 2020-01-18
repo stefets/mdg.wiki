@@ -2,6 +2,7 @@
 * Website http://das.nasophon.de/mididings/
 * Source code https://github.com/dsacre/mididings
 * Default installation : apt-get install mididings (Stable 20120419)
+
 # Dependencies
 ## Raspbian
 * sudo apt-get install libboost1.50-all
@@ -12,7 +13,7 @@
 ## Raspbian and Ubuntu
 * sudo pip install decorator
 * sudo apt-get install libglib2.0-dev
-* sudo apt install libasound2-dev
+* sudo apt install libasound2-dev (ALSA)
 
 ## Optionals 
 * TODO
