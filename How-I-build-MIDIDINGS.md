@@ -1,4 +1,4 @@
-# MIDIDINGS
+# Mididings
 * Website http://das.nasophon.de/mididings/
 * Source code https://github.com/dsacre/mididings
 * Default installation : apt-get install mididings (Stable 20120419)
@@ -13,7 +13,10 @@
 ## Raspbian and Ubuntu
 * sudo pip install decorator
 * sudo apt-get install libglib2.0-dev
-* sudo apt install libasound2-dev (ALSA)
+* ALSA Backend
+    * sudo apt install libasound2-dev
+* JACK Backend
+    * TODO
 
 ## Optionals 
 * TODO
