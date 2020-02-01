@@ -5,22 +5,24 @@
 
 # Dependencies
 ## Raspbian
-* sudo apt-get install libboost1.50-all
+* sudo apt-get install libboost-python1.50-dev
+* sudo apt-get install libboost-thread1.50-dev
 
 ## Ubuntu
-* sudo apt-get install libboost-all-dev
+* sudo apt-get install libboost-python-dev
+* sudo apt-get install libboost-thread-dev
 
 ## Raspbian and Ubuntu
 * sudo pip install decorator
 * sudo apt-get install libglib2.0-dev
-* ALSA Backend
+* For the ALSA Backend
     * sudo apt install libasound2-dev
-* JACK Backend
-    * TODO
+* For the JACK Backend
+    * sudo apt install libjack-jackd2-dev
 
 ## Optionals 
 * TODO
 
 # Build
 * ./setup.py build [--disable-jack-midi] [--disable-alsa-seq] [--enable-smf]
-* ./setup.py install
+* ./setup.py install [--disable-jack-midi] [--disable-alsa-seq] 
