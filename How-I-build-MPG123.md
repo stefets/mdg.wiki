@@ -1,4 +1,4 @@
-# My Mididings script is a frontend to MPG123 _**(mpg123 --remote)**_
+# My Mididings script is _also_ a frontend to MPG123 _**(mpg123 --remote)**_
 This procedure works for my RPI with Ubuntu Mate 16.04
 
 Download MPG123 latest version 
