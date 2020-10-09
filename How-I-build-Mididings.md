@@ -22,7 +22,7 @@
     * sudo apt install libjack-jackd2-dev
 
 ## Optionals 
-* TODO
+* sudo pip install pyinotify for the AutoRestart() class in the hook() function
 
 # Build
 * ./setup.py build [--disable-jack-midi] [--disable-alsa-seq] [--enable-smf]
