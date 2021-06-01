@@ -1,5 +1,3 @@
-## **WORK IN PROGRESS TO MAKE MIDIDINGS RUN UNDER PYTHON3 VIRTUAL ENVIRONMENT**
-
 # Mididings
 * Website http://das.nasophon.de/mididings/
 * Source code https://github.com/dsacre/mididings
