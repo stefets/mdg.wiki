@@ -14,7 +14,7 @@ I had an error with automake (version too old)
 * To fix I had to run that command : 
 **sudo autoreconf** and restart the procedure at step #2
 ***
-I had to update the symlinks in /usr/lib/arm-linux-gnueabihf
+I had to create the symlinks in /usr/lib/arm-linux-gnueabihf
 
         (build) root@rpi3:/usr/local/bin# ldd mpg123
         linux-vdso.so.1 (0x7efea000)
@@ -26,12 +26,14 @@ I had to update the symlinks in /usr/lib/arm-linux-gnueabihf
         libc.so.6 => /lib/arm-linux-gnueabihf/libc.so.6 (0x76d81000)
         /lib/ld-linux-armhf.so.3 (0x76f66000)
 
-* lrwxrwxrwx 1 root root 35 mar 22 12:20 libmpg123.so.0 -> /usr/local/lib/libmpg123.so.0.44.10
-* lrwxrwxrwx 1 root root 33 mar 22 12:30 libout123.so.0 -> /usr/local/lib/libout123.so.0.2.2
-
 **Procedure**
 1. cd /usr/lib/arm-linux-gnueabihf
 1. sudo ln -sf /usr/local/lib/libmpg123.so.0 libmpg123.so.0
 1. sudo ln -sf /usr/local/lib/libout123.so.0 libout123.so.0
 1. sudo ln -sf /usr/local/lib/libsyn123.so.0 libsyn123.so.0
+
+**Result**
+1. lrwxrwxrwx  1 root root       29 Jun  1 22:00 libout123.so.0 -> /usr/local/lib/libout123.so.0
+1. lrwxrwxrwx  1 root root       29 Jun  1 22:01 libmpg123.so.0 -> /usr/local/lib/libmpg123.so.0
+1. lrwxrwxrwx  1 root root       29 Jun  1 22:02 libsyn123.so.0 -> /usr/local/lib/libsyn123.so.0
 
