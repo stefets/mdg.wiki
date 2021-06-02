@@ -1,7 +1,5 @@
 # My Mididings script is _also_ a frontend to MPG123
 
-This procedure works for my RPI with Ubuntu Mate 16.04
-
 Download MPG123 latest version 
 [https://sourceforge.net/projects/mpg123/files/mpg123/](https://sourceforge.net/projects/mpg123/files/mpg123/)
 
