@@ -1,3 +1,5 @@
+**I will not maintain this procedure in the future for the reason that I now use mididings with python3**
+
 # Mididings
 * Website http://das.nasophon.de/mididings/
 * Source code https://github.com/dsacre/mididings
