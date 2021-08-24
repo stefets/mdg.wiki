@@ -1,2 +1,2 @@
 # This is my Mididings configuration Wiki
-* [Manual](http://dsacre.github.io/mididings/doc/)
+* [The mididings documentation](http://dsacre.github.io/mididings/doc/)
