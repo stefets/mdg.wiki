@@ -25,6 +25,6 @@
 * sudo pip install pyliblo
 
 # Installation
-* ./setup.py build
-* ./setup.py install
+* sudo ./setup.py build
+* sudo ./setup.py install
 
