@@ -1,15 +1,19 @@
-# Mididings
-* Website http://das.nasophon.de/mididings/
-* Source code https://github.com/dsacre/mididings
-* Default installation : apt-get install mididings (Stable 20120419)
-* Community : http://groups.google.com/group/mididings
-* My fork : https://github.com/stefets/mididings/tree/build-2021-python3 (Python 3.7.3 and 3.10.3)
+# This procedure is for Python 3.10.x on Raspbian Lite
 
-# On Raspbian Lite
+## Mididings information
+* Website http://das.nasophon.de/mididings/
+* Official source code https://github.com/dsacre/mididings
+* The not recommended default installation : apt-get install mididings (Stable 20120419)
+* Community : https://groups.google.com/group/mididings
+
+## Prerequisite
+* Python 3.10
+* Boost 1.78 (see How I build Boost 1.78)
+* My fork : https://github.com/stefets/mididings/tree/build-2021-python3
+
+## On Raspbian Lite
 * sudo apt-get install python3-venv
 * sudo apt-get install git
-* sudo apt-get install libboost-python-dev
-* sudo apt-get install libboost-thread-dev
 * sudo apt-get install liblo-dev
 * sudo apt-get install libglib2.0-dev
 * For the ALSA Backend
