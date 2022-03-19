@@ -3,7 +3,7 @@
 * Source code https://github.com/dsacre/mididings
 * Default installation : apt-get install mididings (Stable 20120419)
 * Community : http://groups.google.com/group/mididings
-* My fork : https://github.com/stefets/mididings/tree/build-2021-python3
+* My fork : https://github.com/stefets/mididings/tree/build-2021-python3 (Python 3.7.3)
 
 # On Raspbian Lite
 * sudo apt-get install python3-venv
@@ -18,13 +18,13 @@
     * sudo apt install libjack-jackd2-dev
 
 # In a Python3 Virtual Environment
-* sudo pip install decorator
-* sudo pip install pyinotify
-* sudo pip install cython
-* sudo pip install wheel
-* sudo pip install pyliblo
+* pip install decorator
+* pip install pyinotify
+* pip install cython
+* pip install wheel
+* pip install pyliblo
 
 # Installation
-* sudo ./setup.py build
-* sudo ./setup.py install
+* ./setup.py build
+* ./setup.py install
 
