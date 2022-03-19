@@ -3,7 +3,7 @@
 * Source code https://github.com/dsacre/mididings
 * Default installation : apt-get install mididings (Stable 20120419)
 * Community : http://groups.google.com/group/mididings
-* My fork : https://github.com/stefets/mididings/tree/build-2021-python3 (Python 3.7.3)
+* My fork : https://github.com/stefets/mididings/tree/build-2021-python3 (Python 3.7.3 and 3.10.3)
 
 # On Raspbian Lite
 * sudo apt-get install python3-venv
