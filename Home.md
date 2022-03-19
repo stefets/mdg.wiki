@@ -1,2 +1,6 @@
 # This is my Mididings configuration Wiki
-* [The mididings documentation](http://dsacre.github.io/mididings/doc/)
+## The documentation is tested on Python 3.10.3 and Boost 1.78
+
+See pages for the procedures
+
+[The mididings documentation](http://dsacre.github.io/mididings/doc/)
