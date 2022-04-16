@@ -8,7 +8,7 @@
 
 ## Prerequisite
 * Python 3.10.4
-* Boost 1.78 (see How I build Boost 1.78)
+* Boost 1.79 (see How I build Boost 1.79)
 * My fork : https://github.com/stefets/mididings/tree/build-2021-python3
 
 ## On Raspbian Lite
