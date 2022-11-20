@@ -1,9 +1,14 @@
 # My Mididings script is _also_ a frontend to MPG123
 
+**Automatic procedure** 
+
+run /src/scripts/update_mpg123.sh available in the current repository
+
+**Manual procedure**
+
 Download MPG123 latest version 
 [https://sourceforge.net/projects/mpg123/files/mpg123/](https://sourceforge.net/projects/mpg123/files/mpg123/)
 
-**Procedure**
 1. Extract source code to a directory
 1. sudo ./configure --with-cpu=generic_fpu
 1. sudo make
