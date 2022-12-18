@@ -1,4 +1,4 @@
-# This procedure is for Python 3.10.4 on Raspbian Lite
+# This procedure is for Python 3.11.1 on Ubuntu 20.04
 
 ## Mididings information
 * Website http://das.nasophon.de/mididings/
@@ -7,11 +7,11 @@
 * Community : https://groups.google.com/group/mididings
 
 ## Prerequisite
-* Python 3.10.4
+* Python 3.11.1
 * Boost 1.79 (see How I build Boost 1.79)
 * My fork : https://github.com/stefets/mididings/tree/build-2021-python3
 
-## On Raspbian Lite
+## On Ubuntu
 * sudo apt-get install python3-venv
 * sudo apt-get install git
 * sudo apt-get install liblo-dev
@@ -21,7 +21,7 @@
 * For the JACK Backend
     * sudo apt install libjack-jackd2-dev
 
-# Create a Python 3.10.4 virtual environment and activate it
+# Create a Python 3.11.1 virtual environment and activate it
 * pip install decorator
 * pip install pyinotify
 * pip install cython
