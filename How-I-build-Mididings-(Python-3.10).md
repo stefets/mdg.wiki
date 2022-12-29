@@ -1,4 +1,4 @@
-# This procedure is for Python 3.11.1 on Ubuntu 20.04
+# This procedure is for Python 3.10
 
 ## Mididings information
 * Website http://das.nasophon.de/mididings/
@@ -7,7 +7,7 @@
 * Community : https://groups.google.com/group/mididings
 
 ## Prerequisite
-* Python 3.11.1
+* Python 3.10
 * Boost 1.79 (see How I build Boost 1.79)
 * My fork : https://github.com/stefets/mididings/tree/build-2021-python3
 
