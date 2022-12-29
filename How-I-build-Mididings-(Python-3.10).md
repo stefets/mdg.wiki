@@ -21,7 +21,7 @@
 * For the JACK Backend
     * sudo apt install libjack-jackd2-dev
 
-# Create a Python 3.11.1 virtual environment and activate it
+# Create a Python 3.10 virtual environment and activate it
 * pip install decorator
 * pip install pyinotify
 * pip install cython
