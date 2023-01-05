@@ -1,19 +1,19 @@
-# This procedure is for Python 3.10
+# This procedure is for Python 3.11
 
 ## Mididings information
 * Website http://das.nasophon.de/mididings/
 * Official source code https://github.com/dsacre/mididings
 * The not recommended default installation : apt-get install mididings (Stable 20120419)
-* Community : https://groups.google.com/group/mididings
+* Community group : https://groups.google.com/group/mididings
 
 ## Prerequisite
-* Python 3.10
-* Boost 1.79 (see How I build Boost 1.79)
-* My fork : https://github.com/stefets/mididings/tree/build-2021-python3
+* Python 3.11
+* Boost 1.81 (see How I build Boost)
+* The community fork : https://github.com/mididings/mididings
 
 ## On Ubuntu
-* sudo apt-get install python3-venv
-* sudo apt-get install git
+* sudo apt-get install python3.11-venv
+* sudo apt-get install git 
 * sudo apt-get install liblo-dev
 * sudo apt-get install libglib2.0-dev
 * For the ALSA Backend
@@ -21,7 +21,8 @@
 * For the JACK Backend
     * sudo apt install libjack-jackd2-dev
 
-# Create a Python 3.10 virtual environment and activate it
+# Create a Python 3.11 virtual environment and activate it
+* pip install build
 * pip install decorator
 * pip install pyinotify
 * pip install cython
@@ -29,6 +30,6 @@
 * pip install pyliblo
 
 # Installation
-* ./setup.py build
-* ./setup.py install
+* Clone the community fork : https://github.com/mididings/mididings
+* make build
 
