@@ -27,9 +27,10 @@
 * pip install pyinotify
 * pip install cython
 * pip install wheel
-* pip install pyliblo
+* Clone the community fork : https://github.com/mididings/pyliblo for OSC
 
 # Installation
 * Clone the community fork : https://github.com/mididings/mididings
 * make build
+* pip install dist/mididings*.whl
 
