@@ -1,4 +1,5 @@
 # Build Bootstrap to works with Python 3.11.1
+* sudo apt install python3.11-dev
 * Download Boost https://www.boost.org/users/history/version_1_81_0.html
 * ./bootstrap.sh --prefix=/usr --with-python=python3 --with-libraries=python --with-libraries=thread
 * ./b2 stage -j4 threading=multi link=shared
