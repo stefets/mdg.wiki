@@ -2,8 +2,8 @@
 
 ## Mididings information
 * Website http://das.nasophon.de/mididings/
-* Official source code https://github.com/dsacre/mididings
-* The not recommended default installation : apt-get install mididings (Stable 20120419)
+* Official source code https://github.com/dsacre/mididings (ABANDONNED)
+* Official community fork https://github.com/mididings/mididings (REBORN 2023)
 * Community group : https://groups.google.com/group/mididings
 
 ## Prerequisite
