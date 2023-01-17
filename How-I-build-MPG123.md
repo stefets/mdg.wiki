@@ -33,9 +33,13 @@ I had to create the symlinks in /usr/lib/arm-linux-gnueabihf
 
 **Procedure**
 1. cd /usr/lib/arm-linux-gnueabihf
-1. sudo ln -sf /usr/local/lib/libmpg123.so.0 libmpg123.so.0
-1. sudo ln -sf /usr/local/lib/libout123.so.0 libout123.so.0
-1. sudo ln -sf /usr/local/lib/libsyn123.so.0 libsyn123.so.0
+
+`sudo ln -sf /usr/local/lib/libmpg123.so.0 libmpg123.so.0`
+
+`sudo ln -sf /usr/local/lib/libout123.so.0 libout123.so.0`
+
+`sudo ln -sf /usr/local/lib/libsyn123.so.0 libsyn123.so.0`
+
 
 **Result**
 1. lrwxrwxrwx  1 root root       29 Jun  1 22:00 libout123.so.0 -> /usr/local/lib/libout123.so.0
