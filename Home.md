@@ -2,4 +2,4 @@
 
 See pages for the procedures
 
-[The mididings documentation](http://dsacre.github.io/mididings/doc/)
+[The mididings documentation](https://mididings.github.io/mididings/)
