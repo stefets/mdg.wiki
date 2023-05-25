@@ -1,6 +1,6 @@
 # This is my procedures for buildings the mididings community version from scratch
 
-See the step by step pages for the procedures
+Follow the Step 1 to Step 5 pages to get a working mididings version
 
 Let me know for any corrections or improvements
 
