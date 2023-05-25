@@ -1,6 +1,8 @@
 # To use OSC with mididings we need pyliblo
+## In a Python 3.11 virtual environment
 * sudo apt-get install liblo-dev
 * git clone https://github.com/mididings/pyliblo.git
-* pip install build
-* python -m build --wheel
-* pip install dist/*.whl
+* pip install cython
+* pip install wheel
+* just build
+* pip install dist/filename.whl
