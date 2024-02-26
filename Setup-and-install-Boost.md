@@ -2,7 +2,7 @@
 * apt-get install libboost-dev
 * apt-get install libboost-python-dev
 
-# Build Bootstrap
+# Build Bootstrap latest
 ## Don't do the build inside a virtual environment
 * sudo apt install python3.xx-dev
 * sudo apt install g++
