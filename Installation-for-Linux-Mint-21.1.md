@@ -15,10 +15,11 @@
 
 # Do the installation in a Python Virtual Environment
 * Create and activate a virtual environment 
-  * python3 -m venv venv  
-  * . venv/bin/activate
-* In the mididings directory
-  * pip install wheel
+  * python3 -m venv path/to/venv/mididings_venv
+  * Activate the environment 
+    * source /path/to/venv/mididings_venv/bin/activate
+
+* In the mididings directory where you have cloned the repo
   * pip install .
 
 # Mididings information
